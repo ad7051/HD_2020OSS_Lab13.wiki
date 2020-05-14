@@ -5,3 +5,6 @@
 임연규: manage.h,show.h,show.c등
 황수환:wiki,readme,manage.c
 를 맡기로 하였다.
+
+이후 제작 과정에서 헤더파일을 기반으로 하여 내용이 변화하였는데 특히 헤더파일은 다음과 같다.
+![슬라이드1](https://user-images.githubusercontent.com/63580888/81923529-c9f6d600-9618-11ea-96a2-f0ee64286d3e.JPG)
